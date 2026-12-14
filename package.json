@@ -22,7 +22,7 @@
     "canvas-confetti": "^1.9.4",
     "dotenv": "^17.2.3",
     "express": "^4.21.2",
-    "learning-app-kit": "https://github.com/onokomachi/learning-app-kit/archive/77f13b04d19f938690a34c5d32f1f9b4afd67b51.tar.gz",
+    "learning-app-kit": "https://github.com/onokomachi/learning-app-kit/archive/eb96fcc7588ba4c9c3c985c76bbb23b075f6d0b6.tar.gz",
     "lucide-react": "^0.546.0",
     "motion": "^12.23.24",
     "react": "^19.0.1",
